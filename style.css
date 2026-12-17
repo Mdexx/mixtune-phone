@@ -33,3 +33,10 @@ p { color:#ccc; }
 .code.bad p { color: #ffd0d0; margin: 6px 0; }
 .inp { flex: 2; width: 100%; background: #1c1c1e; border: 1px solid var(--line); border-radius: 12px; padding: 12px; color: var(--text); font-size: 16px; }
 .btn.small { flex: 1; padding: 12px; font-size: 14px; margin-top: 0; }
+.hid { color: var(--accent); background: #3b3456; border-radius: 6px; padding: 0 4px; }
+.gap { margin-top: 16px; }
+.item { margin-bottom: 10px; }
+.card > .sum { font-size: 24px; font-weight: 800; color: var(--text); margin: 4px 0; text-align: left; }
+.wide { width: 100%; font-size: 24px; font-weight: 700; }
+.pick { display: block; width: 100%; text-align: left; background: var(--bg); border: 2px solid var(--line); border-radius: 12px; padding: 12px; margin-bottom: 8px; }
+.pick.on { border-color: var(--accent); }
